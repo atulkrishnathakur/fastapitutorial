@@ -63,3 +63,5 @@ p58_pytest_configuration/venv
 p58_pytest_unit_testing/venv
 p59_integration_testing/venv
 p60_pytest_report/venv
+p61_docker_and_fastapi/venv
+p62_get_url_details/venv
